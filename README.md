@@ -613,12 +613,14 @@ this.registeredHandlers.add('config', this.configFunc);
   "wipe": 1147412,
   "nextDay": 1453,
   "nextNight": 775,
-  "nextWipe": 22
+  "nextWipe": 22,
+  "date": 420177600000
 }</code></pre>
     <pre><code>// wipe usage: getTimeDisplay(wipe * 1000) + ' ago'
 // nextDay usage: getTimeDisplay(nextDay)
 // nextNight usage: getTimeDisplay(nextNight)
-// nextWipe usage: nextWipe + 'd'</code></pre>
+// nextWipe usage: nextWipe + 'd'
+// date usage: new Date(date).toDateString()</code></pre>
   </li>
   <li>
     <b>Device</b><a name="Device"></a>
@@ -1024,7 +1026,10 @@ this.registeredHandlers.add('config', this.configFunc);
   "timeScale": 1,
   "sunrise": 7.25677490234375,
   "sunset": 19.769290924072266,
-  "time": 11.310050010681152
+  "time": 11.310050010681152,
+  "year": 1983,
+  "month": 4,
+  "day": 26
 }</code></pre>
   </li>
 </ul>
